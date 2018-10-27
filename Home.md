@@ -1,7 +1,7 @@
 # App Name
 
 ## Sprint Planning
-[Sprint Planning (23 10 2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-0---Documentation)
+[Sprint Planning (23/10/2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-0---Documentation)
 ## Daily Meeting
 [Daily Meeting (24/10/2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(24-10-2018))
 ## Sprint reviews
