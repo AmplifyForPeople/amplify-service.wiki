@@ -4,6 +4,7 @@
 # Amplify glossary
 - **user**: android device
 - **client**: establishment
+- **amplify site**: establishment with Amplify technology (client)
 - **datasource**: android device
 - **preferences**: genres, artists
 - **playlist**: list of songs 
