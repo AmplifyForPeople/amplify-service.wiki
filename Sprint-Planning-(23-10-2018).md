@@ -16,7 +16,7 @@
 * The majority (if possible all) of the functional requirements of the solution must be detected.
 For validation, it will be expected to obtain a document containing all the identified functional requirements.
 
-✅ [Document of requirements](https://docs.google.com/document/d/181QdSxNbeYAh5x1awtndzrY54YGrS2-fu9gzfSDH6NM/edit?usp=sharing)
+    ✅ [Document of requirements](https://docs.google.com/document/d/181QdSxNbeYAh5x1awtndzrY54YGrS2-fu9gzfSDH6NM/edit?usp=sharing)
 
 **Uses Cases**
 * It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
@@ -49,7 +49,7 @@ For the validation it is expected to obtain a document where all these agents ar
 **Glossary**
 * A glossary is required in which all the words that may cause confusion among the members of the group are included. It is expected to obtain a document "The glossary", in which the words that can cause confusion in the development team are pointed out.
 
-✅ [Glossary](https://github.com/AmplifyForPeople/amplify-service/wiki/Glossary)
+    ✅ [Glossary](https://github.com/AmplifyForPeople/amplify-service/wiki/Glossary)
 
 **Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are:** 
 
