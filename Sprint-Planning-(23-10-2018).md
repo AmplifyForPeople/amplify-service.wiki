@@ -45,6 +45,8 @@ For the validation it is expected to obtain a document where all these agents ar
 
      It is expected to obtain a document containing all this information.
 
+    ✅ [Technologies]https://github.com/AmplifyForPeople/amplify-service/wiki/Technologies)
+
 **App architecture**
 * The entire architecture that is expected to be used in the solution must be clearly defined. As validation: A diagram must be obtained showing all the architecture planned for the application.
 
