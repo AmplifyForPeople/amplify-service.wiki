@@ -11,8 +11,8 @@ https://angular.io/
 https://spring.io/
 
 ## Dependencies
-
-<dependency>
+```
+        <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
         </dependency>
@@ -33,3 +33,4 @@ https://spring.io/
             <artifactId>postgresql</artifactId>
             <scope>runtime</scope>
         </dependency>
+```
