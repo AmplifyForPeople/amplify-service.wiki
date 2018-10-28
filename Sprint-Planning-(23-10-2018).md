@@ -2,10 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Sergi López   |  Developer    |   
+| Sergi López   |  Scrum master    |   
 | Kevin García  |  Developer    |  
 | Franco Friz   |  Developer    | 
-| Arnau Diaz    |  Scrum Master |   
+| Arnau Diaz    |  Developer    |   
 
 
 ## Spring Planing Overview
