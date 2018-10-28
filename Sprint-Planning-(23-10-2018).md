@@ -50,6 +50,8 @@ For the validation it is expected to obtain a document where all these agents ar
 **App architecture**
 * The entire architecture that is expected to be used in the solution must be clearly defined. As validation: A diagram must be obtained showing all the architecture planned for the application.
 
+    ✅ [Architecture diagram](https://drive.google.com/file/d/13MniTqbMbpa-laNry6fG6sUbE_BVKuBw/view?usp=sharing)
+
 **Glossary**
 * A glossary is required in which all the words that may cause confusion among the members of the group are included. It is expected to obtain a document "The glossary", in which the words that can cause confusion in the development team are pointed out.
 
