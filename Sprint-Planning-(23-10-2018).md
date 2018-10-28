@@ -18,6 +18,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Arnau Díaz  | Detection of agents, add Glossary and Technologies to use  | 
+| Sergi López  | Define the backlog (User cases) and Uses cases  |   
+| Kevin García |  Definition of the Data Model and taking requirements (web app) |  
+| Franco Friz |  Taking requirements (mobile app) and create the first App architecture |  
