@@ -23,17 +23,31 @@ For validation, it will be expected to obtain a document containing all the iden
 * It is important for planning that we correctly define the "User case" to clarify the solution. It is expected to obtain a document where the "User Cases" are clearly defined and identified.
 
 **Definition of the Data Model**
-* It has to define and specify the data that the applications that comfort the solution must have in permanent memory (BD) and which will be consulted (expected DTO).For the validation of this point you will expect to obtain the following documents:
+* It has to define and specify the data that the applications that comfort the solution must have in permanent memory (BD) and which will be consulted (expected DTO). For the validation of this point you will expect to obtain the following documents:
+
      1. Diagram of the data base / s. 
      2. Document showing the DTOs that will send / receive each of the applications that make up the solution. 
 
-**Uses Cases**
-* It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
+**Detection of Agents**
+* It is required that all the agents that make up the solution be clearly specified. An agent is understood as any independent entity, with sufficient identity, of third parties or not, that in some way are involved in the solution.
+For the validation it is expected to obtain a document where all these agents are included with a brief description of how they affect the solution.
 
-**Uses Cases**
-* It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
+**Technologies to use**
+* For the solution, it must be clearly defined what technologies will be used for its development. It is necessary to define:
 
-Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
+     1. The idles that will be used.
+     2. The versions of the technologies that will be used.
+     3. As well as intermediate services that will be used.
+
+     It is expected to obtain a document containing all this information.
+
+**App architecture**
+* The entire architecture that is expected to be used in the solution must be clearly defined. As validation: A diagram must be obtained showing all the architecture planned for the application.
+
+**Glossary**
+* A glossary is required in which all the words that may cause confusion among the members of the group are included. It is expected to obtain a document "The glossary", in which the words that can cause confusion in the development team are pointed out.
+
+**Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are:** 
 
 | Team Member  | Overall Task Description  |  
 |---|---|
