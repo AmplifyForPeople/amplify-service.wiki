@@ -16,7 +16,7 @@ TODO
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
-| Team Member  | Overall Task Desription  |  
+| Team Member  | Overall Task Description  |  
 |---|---|
 | XXXXX  | Task Description  |   
 | XXXXX |  Task Description |  
