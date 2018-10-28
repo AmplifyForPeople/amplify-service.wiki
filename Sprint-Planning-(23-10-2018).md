@@ -16,6 +16,8 @@
 * The majority (if possible all) of the functional requirements of the solution must be detected.
 For validation, it will be expected to obtain a document containing all the identified functional requirements.
 
+✅ [Document of requirements](https://docs.google.com/document/d/181QdSxNbeYAh5x1awtndzrY54YGrS2-fu9gzfSDH6NM/edit?usp=sharing)
+
 **Uses Cases**
 * It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
 
