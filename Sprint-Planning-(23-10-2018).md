@@ -12,7 +12,12 @@
 
 ![Sprint-0-Amplify](https://github.com/AmplifyForPeople/Library/blob/master/Issues-Sprint0.png?raw=true)
 
-TODO
+**Taking Requirements**
+* The majority (if possible all) of the functional requirements of the solution must be detected.
+For validation, it will be expected to obtain a document containing all the identified functional requirements.
+
+**Uses Cases**
+* It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
