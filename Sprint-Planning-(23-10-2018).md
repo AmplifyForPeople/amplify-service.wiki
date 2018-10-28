@@ -34,6 +34,8 @@ For validation, it will be expected to obtain a document containing all the iden
 * It is required that all the agents that make up the solution be clearly specified. An agent is understood as any independent entity, with sufficient identity, of third parties or not, that in some way are involved in the solution.
 For the validation it is expected to obtain a document where all these agents are included with a brief description of how they affect the solution.
 
+    ✅ [Agents](https://github.com/AmplifyForPeople/amplify-service/wiki/Agents)
+
 **Technologies to use**
 * For the solution, it must be clearly defined what technologies will be used for its development. It is necessary to define:
 
