@@ -1,7 +1,9 @@
 # Amplify _For People_
 
 [Glossary](https://github.com/AmplifyForPeople/amplify-service/wiki/Glossary)
+
 [Agents](https://github.com/AmplifyForPeople/amplify-service/wiki/Agents)
+
 [Technologies](https://github.com/AmplifyForPeople/amplify-service/wiki/Technologies)
 
 ## Sprint Planning
