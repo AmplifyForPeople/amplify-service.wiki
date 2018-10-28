@@ -49,6 +49,8 @@ For the validation it is expected to obtain a document where all these agents ar
 **Glossary**
 * A glossary is required in which all the words that may cause confusion among the members of the group are included. It is expected to obtain a document "The glossary", in which the words that can cause confusion in the development team are pointed out.
 
+✅ [Glossary](https://github.com/AmplifyForPeople/amplify-service/wiki/Glossary)
+
 **Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are:** 
 
 | Team Member  | Overall Task Description  |  
