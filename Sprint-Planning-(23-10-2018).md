@@ -19,6 +19,20 @@ For validation, it will be expected to obtain a document containing all the iden
 **Uses Cases**
 * It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
 
+**Define the backlog (User Cases)**
+* It is important for planning that we correctly define the "User case" to clarify the solution. It is expected to obtain a document where the "User Cases" are clearly defined and identified.
+
+**Definition of the Data Model**
+* It has to define and specify the data that the applications that comfort the solution must have in permanent memory (BD) and which will be consulted (expected DTO).For the validation of this point you will expect to obtain the following documents:
+     1. Diagram of the data base / s. 
+     2. Document showing the DTOs that will send / receive each of the applications that make up the solution. 
+
+**Uses Cases**
+* It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
+
+**Uses Cases**
+* It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
+
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
 | Team Member  | Overall Task Description  |  
