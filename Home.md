@@ -1,4 +1,5 @@
 # Amplify _For People_
+> Please other teams, don't copy :smile: 
 
 [Glossary](https://github.com/AmplifyForPeople/amplify-service/wiki/Glossary)
 
