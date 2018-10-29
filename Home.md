@@ -11,6 +11,7 @@
 [Sprint Planning (31-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(31-10-2018))
 ## Daily Meeting
 [Daily Meeting (24/10/2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(24-10-2018))
+[Daily Meeting (29-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(29-10-2018))
 ## Sprint reviews
 
 ## Sprint Retrospective
