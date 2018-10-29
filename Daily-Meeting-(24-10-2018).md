@@ -2,10 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Kevin  | Developer     |   
-| Sergi  |  Developer    |  
+| Kevin  | Developer  |   
+| Sergi  |  Scrum Master    |  
 | Franco |  Developer    |  
-| Arnau  |  Scrum Master |  
+| Arnau  |  Developer    |  
 
 
 ## Actions
