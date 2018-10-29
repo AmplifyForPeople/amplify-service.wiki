@@ -1,5 +1,7 @@
 # Amplify _For People_
-> Please other teams, don't copy :pray:  
+> From people for people :man: :woman: :dog: , iot plataform :play_or_pause_button: to connect android devices :iphone:  and learn :abc: from their taste :tongue: :thinking: . Machine :slot_machine: learning :muscle: and recomendation :cupid: engine to create shared :satellite: :artificial_satellite: playlist for the users  in the same area. 
+
+> Please other teams, don't copy :fire: :fire: :fire: :boom: :boom: :pray:  
 
 [Glossary](https://github.com/AmplifyForPeople/amplify-service/wiki/Glossary) :book: 
 
