@@ -7,11 +7,11 @@
 [Technologies](https://github.com/AmplifyForPeople/amplify-service/wiki/Technologies)
 
 ## Sprint Planning
-[Sprint Planning (23/10/2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(23-10-2018))
+[Sprint Planning (23-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(23-10-2018))
 
 [Sprint Planning (31-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(31-10-2018))
 ## Daily Meeting
-[Daily Meeting (24/10/2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(24-10-2018))
+[Daily Meeting (24-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(24-10-2018))
 
 [Daily Meeting (29-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(29-10-2018))
 ## Sprint reviews
