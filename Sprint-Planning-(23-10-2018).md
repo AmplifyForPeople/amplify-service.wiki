@@ -22,7 +22,8 @@ For validation, it will be expected to obtain a document containing all the iden
 * It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
 
 **Define the backlog (User Cases)**
-* It is important for planning that we correctly define the "User case" to clarify the solution. It is expected to obtain a document where the "User Cases" are clearly defined and identified.
+* It is important for planning that we correctly define the "User case" to clarify the solution.
+    * It is expected to obtain a document where the "User Cases" are clearly defined and identified.
 
 **Definition of the Data Model**
 * It has to define and specify the data that the applications that comfort the solution must have in permanent memory (BD) and which will be consulted (expected DTO). For the validation of this point you will expect to obtain the following documents:
@@ -32,7 +33,8 @@ For validation, it will be expected to obtain a document containing all the iden
 
 **Detection of Agents**
 * It is required that all the agents that make up the solution be clearly specified. An agent is understood as any independent entity, with sufficient identity, of third parties or not, that in some way are involved in the solution.
-For the validation it is expected to obtain a document where all these agents are included with a brief description of how they affect the solution.
+
+    * For the validation it is expected to obtain a document where all these agents are included with a brief description of how they affect the solution.
 
     ✅ [Agents](https://github.com/AmplifyForPeople/amplify-service/wiki/Agents)
 
