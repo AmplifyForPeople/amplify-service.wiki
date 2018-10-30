@@ -18,7 +18,7 @@ In this sprint will work the design of the first graphical user interface in And
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
 	* To validate this issue, will be required a hand-made sketch.
 
-        ✅ [Hand-made sketch](https://drive.google.com/file/d/1tdRjK6CGAocKwZ5DI-MUOMc1zVLmfWMx/view?usp=sharing)
+       ✅ [Hand-made sketch](https://drive.google.com/file/d/1tdRjK6CGAocKwZ5DI-MUOMc1zVLmfWMx/view?usp=sharing)
 
 **Determine the Entry Points**
 * Determine the Entry Points of the App.
