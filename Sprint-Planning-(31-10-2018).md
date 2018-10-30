@@ -38,13 +38,21 @@ In this sprint will work the design of the first graphical user interface in And
 * Creación de la pantalla de descripción, teniendo en cuenta el diseño establecido en las issues anteriores.
 	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
 
-**Creación de la pantalla Descripción del app (Para que sirve la app)**
-* Creación de la pantalla de descripción, teniendo en cuenta el diseño establecido en las issues anteriores.
-	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
+**Creación de la pantallas de login & términos y condiciones**
+* Creación de la pantallas de login & términos y condiciones teniendo en cuenta el diseño establecido en las issues anteriores.
+	* To validate this issue, es necesario añadir las actividades android en el proyecto del repositorio.
+
+**Creación de la pantallas de registro**
+* Creación de la pantallas de registro teniendo en cuenta el diseño establecido en las issues anteriores.
+	* To validate this issue, es necesario añadir las actividades android en el proyecto del repositorio.
 
 **Creación de las pantallas Main (Discover, Amplify Site & Profile)**
 * Creación de la pantallas Main, y teniendo en cuenta los detalles de cada una de las diferentes pantallas main, para ello se necesitará la creación de cómo mínimo seis pantallas diferentes.
 	* To validate this issue, es necesario crear las actividades correspondientes de android en el proyecto del repositorio.
+
+**Revisión de las pantallas por parte del equipo**
+* Revisión de las pantallas por parte de todo el equipo para su validación.
+	* To validate this issue, es necesario que las pantallas estén correctas para el equipo.
 
 | Team Member  | Overall Task Description  |  
 |---|---|
