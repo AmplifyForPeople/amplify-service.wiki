@@ -51,11 +51,6 @@ In this sprint will work the design of the first graphical user interface in And
 	* To validate this issue, is necessary to add the activity in the repository.
 
 **Create the main screen (Discover, Amplify Site & Profile)**
-* Creation of the register screen, according to the design established in previous issues.
-	* To validate this issue, is necessary to add the activity in the repository.
-
-
-**Creación de las pantallas Main (Discover, Amplify Site & Profile)**
 * epic issue
 * Creation of the main screens, according to the design established in previous issues.
         * To validate this issue, is necessary to add the activities in the repository.
