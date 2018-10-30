@@ -50,7 +50,7 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the register screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
 
-**Create the main screen (Discover, Amplify Site & Profile)**
+**Create the main screens (Discover, Amplify Site & Profile)**
 * epic issue
 * Creation of the main screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
@@ -62,7 +62,7 @@ In this sprint will work the design of the first graphical user interface in And
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  | To assign  |
-| Sergi López  |  To assign  |   
-| Kevin García |  To assign  |  
-| Franco Friz |   Generate the first sketch, Generate an interactive prototype, develop a android project  |
+| Arnau Díaz  | Generate the first sketch, Android project synch, Create the Description screen  |
+| Sergi López  |  Android project synch, Create the login screen, Create the register screens, Create the main screens  |   
+| Kevin García |  Android project synch, Create the terms and conditions screen  |  
+| Franco Friz |   Generate the first sketch, Generate an interactive prototype, develop a android project, Android project synch, Create presentation screen, Create the main screens  |
