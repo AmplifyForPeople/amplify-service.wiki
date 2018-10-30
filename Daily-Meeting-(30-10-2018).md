@@ -10,7 +10,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-
+|Small| Re-do dto data model| Sergi and Kevin| We had to re-do the dto data model, was inconsiscent
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
