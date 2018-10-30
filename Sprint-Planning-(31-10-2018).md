@@ -68,7 +68,7 @@ In this sprint will work the design of the first graphical user interface in And
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  | Generate the first sketch, Android project synch, Create the Description screen  |
-| Sergi López  |  Android project synch, Create the login screen, Create the register screens, Create the main screens  |   
-| Kevin García |  Android project synch, Create the terms and conditions screen  |  
-| Franco Friz |   Generate the first sketch, Generate an interactive prototype, develop a android project, Android project synch, Create presentation screen, Create the main screens  |
+| Arnau Díaz  | Generate the first sketch, Android project synch, Create the Description screen, Validate the screens and re-factor code  |
+| Sergi López  |  Android project synch, Create the login screen, Create the register screens, Create the main screens, Validate the screens  |   
+| Kevin García |  Android project synch, Create the terms and conditions screen, Validate the screens  |  
+| Franco Friz |   Generate the first sketch, Generate an interactive prototype, develop a android project, Android project synch, Create presentation screen, Create the main screens, Validate the screens  |
