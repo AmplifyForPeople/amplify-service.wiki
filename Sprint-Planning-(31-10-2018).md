@@ -1,26 +1,34 @@
-
-# Sprint 1 - Documentation (31/10/2018 -> xx/xx/2018)
+# Sprint 1 - Android GUI (31/10/2018 -> 05/11/2018)
 
 | Assistant  | Role  |  
 |---|---|
-| Sergi López   |  Scrum master    |   
-| Kevin García  |  Developer    |  
-| Franco Friz   |  Developer    |
-| Arnau Diaz    |  Developer    |   
+| Sergi López   |  Developer	|   
+| Kevin García  |  Developer	|  
+| Franco Friz   |  Scrum master |
+| Arnau Diaz	|  Developer	|   
 
 
-## Sprint Planing Overview
+## Sprint Planning Overview
+
+In this sprint will work the design of the first graphical user interface in Android. This has been decided to apply the following issues. 
 
 [insert image when issues are created]
 
-**Taking Requirements**
-* The majority (if possible all) of the functional requirements of the solution must be detected.
-For validation, it will be expected to obtain a document containing all the identified functional requirements.
+**Generate the first sketch**
+* Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
+	* To validate this issue, will be required a hand-made sketch.
 
+**Generate an interactive prototype**
+* Realization of an interactive prototyping to be able to observe in a more realistic way how the application will be.
+	* To validate this issue, will be is required an interactive prototype.
+
+**Develop a android project**
+* Creation of the Android project, taking into account the properties previously discussed with the tame such as minimum SDK version.
+	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / amplify-android repository.
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  | Detection of agents, add Glossary and Technologies to use  |
-| Sergi López  | Define the backlog (User cases) and Uses cases  |   
-| Kevin García |  Definition of the Data Model and taking requirements (web app) |  
-| Franco Friz |  Taking requirements (mobile app) and create the first App architecture | 
+| Arnau Díaz  | To assign  |
+| Sergi López  |  To assign  |   
+| Kevin García |  To assign  |  
+| Franco Friz |   Generate the first sketch, Generate an interactive prototype, develop a android project  |
