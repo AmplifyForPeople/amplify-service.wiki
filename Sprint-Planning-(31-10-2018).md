@@ -26,6 +26,26 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the Android project, taking into account the properties previously discussed with the tame such as minimum SDK version.
 	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / amplify-android repository.
 
+**Sincronización del proyecto Android**
+* Sincronización del proyecto android para todo los equipos del Team.
+	* To validate this issue, es necesario ejecutar en un emulador la actividad de ejemplo.
+
+**Creación de la pantalla Presentación**
+* Creación de la pantalla de inicio de l'app, teniendo en cuenta el diseño establecido en las issues anteriores.
+	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
+
+**Creación de la pantalla Descripción del app (Para que sirve la app)**
+* Creación de la pantalla de descripción, teniendo en cuenta el diseño establecido en las issues anteriores.
+	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
+
+**Creación de la pantalla Descripción del app (Para que sirve la app)**
+* Creación de la pantalla de descripción, teniendo en cuenta el diseño establecido en las issues anteriores.
+	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
+
+**Creación de las pantallas Main (Discover, Amplify Site & Profile)**
+* Creación de la pantallas Main, y teniendo en cuenta los detalles de cada una de las diferentes pantallas main, para ello se necesitará la creación de cómo mínimo seis pantallas diferentes.
+	* To validate this issue, es necesario crear las actividades correspondientes de android en el proyecto del repositorio.
+
 | Team Member  | Overall Task Description  |  
 |---|---|
 | Arnau Díaz  | To assign  |
