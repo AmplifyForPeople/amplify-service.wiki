@@ -23,11 +23,11 @@ In this sprint will work the design of the first graphical user interface in And
 	* To validate this issue, will be is required an interactive prototype.
 
 **Develop a android project**
-* Creation of the Android project, taking into account the properties previously discussed with the tame such as minimum SDK version.
-	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / amplify-android repository.
+* Creation of the Android project, taking into account the properties previously discussed with the team such as minimum SDK version.
+	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / android-project repository.
 
 **Android project synch**
-* Synchronziation of the android project by all the team members.
+* Synchronization of the android project by all the team members.
 	* To validate this issue, is necessary to execute with the emulator the WelcomeActivity without any error of execution.
 
 **Create presentation screen**
