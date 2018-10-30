@@ -46,8 +46,8 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the terms and conditions screen, according to the design established in previous issues.
 	* To validate this issue,  is necessary to add the activity in the repository.
 
-**Create the register screen**
-* Creation of the register screen, according to the design established in previous issues.
+**Create the register screens**
+* Creation of the register screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
 
 **Create the main screen (Discover, Amplify Site & Profile)**
