@@ -59,10 +59,8 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the main screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
 
-
 **Review of all the screens**
 * Validate the screens and re-factor code.
-
 
 | Team Member  | Overall Task Description  |  
 |---|---|
