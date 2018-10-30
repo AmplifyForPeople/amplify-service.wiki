@@ -30,6 +30,7 @@ For validation, it will be expected to obtain a document containing all the iden
 
      1. Diagram of the data base / s. 
      2. Document showing the DTOs that will send / receive each of the applications that make up the solution. 
+    ✅ [DTOs](https://docs.google.com/document/d/1tDQViGXSYyyvhseYwMdMPfRiwgqf6FGUOrk9JGYjt0c/edit?usp=sharing)
 
 **Detection of Agents**
 * It is required that all the agents that make up the solution be clearly specified. An agent is understood as any independent entity, with sufficient identity, of third parties or not, that in some way are involved in the solution.
