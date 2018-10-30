@@ -26,33 +26,43 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the Android project, taking into account the properties previously discussed with the tame such as minimum SDK version.
 	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / amplify-android repository.
 
-**Sincronización del proyecto Android**
-* Sincronización del proyecto android para todo los equipos del Team.
-	* To validate this issue, es necesario ejecutar en un emulador la actividad de ejemplo.
+**Android project synch**
+* Synchronziation of the android project by all the team members.
+	* To validate this issue, is necessary to execute with the emulator the WelcomeActivity without any error of execution.
 
-**Creación de la pantalla Presentación**
-* Creación de la pantalla de inicio de l'app, teniendo en cuenta el diseño establecido en las issues anteriores.
-	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
+**Create presentation screen**
+* Creation of the Welcome screen design, according to the design established in previous issues.
+	* To validate this issue, is necessary to add the activity in the repository.
 
-**Creación de la pantalla Descripción del app (Para que sirve la app)**
-* Creación de la pantalla de descripción, teniendo en cuenta el diseño establecido en las issues anteriores.
-	* To validate this issue, es necesario añadir la actividad android en el proyecto del repositorio.
+**Create the Description screen**
+* Creation of the description screen, according to the design established in previous issues.
+	* To validate this issue,  is necessary to add the activity in the repository.
 
-**Creación de la pantallas de login & términos y condiciones**
-* Creación de la pantallas de login & términos y condiciones teniendo en cuenta el diseño establecido en las issues anteriores.
-	* To validate this issue, es necesario añadir las actividades android en el proyecto del repositorio.
+**Create the login screen**
+* Creation of the login screen, according to the design established in previous issues.
+	* To validate this issue,  is necessary to add the activity in the repository.
 
-**Creación de la pantallas de registro**
-* Creación de la pantallas de registro teniendo en cuenta el diseño establecido en las issues anteriores.
-	* To validate this issue, es necesario añadir las actividades android en el proyecto del repositorio.
+**Create the terms and conditions screen**
+* Creation of the terms and conditions screen, according to the design established in previous issues.
+	* To validate this issue,  is necessary to add the activity in the repository.
+
+**Create the register screen**
+* Creation of the register screen, according to the design established in previous issues.
+	* To validate this issue, is necessary to add the activity in the repository.
+
+**Create the main screen (Discover, Amplify Site & Profile)**
+* Creation of the register screen, according to the design established in previous issues.
+	* To validate this issue, is necessary to add the activity in the repository.
+
 
 **Creación de las pantallas Main (Discover, Amplify Site & Profile)**
-* Creación de la pantallas Main, y teniendo en cuenta los detalles de cada una de las diferentes pantallas main, para ello se necesitará la creación de cómo mínimo seis pantallas diferentes.
-	* To validate this issue, es necesario crear las actividades correspondientes de android en el proyecto del repositorio.
+* epic issue
+* Creation of the main screens, according to the design established in previous issues.
+        * To validate this issue, is necessary to add the activities in the repository.
 
-**Revisión de las pantallas por parte del equipo**
-* Revisión de las pantallas por parte de todo el equipo para su validación.
-	* To validate this issue, es necesario que las pantallas estén correctas para el equipo.
+**Review of all the screens**
+* Validate the screens and re-factor code.
+
 
 | Team Member  | Overall Task Description  |  
 |---|---|
