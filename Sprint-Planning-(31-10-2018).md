@@ -24,6 +24,8 @@ In this sprint will work the design of the first graphical user interface in And
 * Determine the Entry Points of the App.
 	* To validate this issue, will be required a document explaining that entry points will have the application.
 
+       ✅ [Entry Points](https://docs.google.com/document/d/1pRl3wNp7dQuBbyfIV9D29J9vU0widNnkCDye3b0mvf0/edit?usp=sharing)
+
 **Generate an interactive prototype**
 * Realization of an interactive prototyping to be able to observe in a more realistic way how the application will be.
 	* To validate this issue, will be is required an interactive prototype.
