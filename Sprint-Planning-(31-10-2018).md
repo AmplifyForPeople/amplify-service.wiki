@@ -18,6 +18,10 @@ In this sprint will work the design of the first graphical user interface in And
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
 	* To validate this issue, will be required a hand-made sketch.
 
+**Determine the Entry Points**
+* Determine the Entry Points of the App.
+	* To validate this issue, will be required a document explaining that entry points will have the application.
+
 **Generate an interactive prototype**
 * Realization of an interactive prototyping to be able to observe in a more realistic way how the application will be.
 	* To validate this issue, will be is required an interactive prototype.
