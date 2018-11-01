@@ -31,6 +31,7 @@ In this sprint will work the design of the first graphical user interface in And
 	* To validate this issue, will be is required an interactive prototype.
 
        ✅ [interactive prototype](https://marvelapp.com/1afb6fd6/screen/49797520)
+       
        ✅ [Diagram and views](https://drive.google.com/drive/folders/1lYGo9a9NUEL-RwgC_-IX3al7Dy5gQl1u?usp=sharing)
 
 
