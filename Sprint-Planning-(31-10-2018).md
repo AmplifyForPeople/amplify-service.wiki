@@ -30,6 +30,10 @@ In this sprint will work the design of the first graphical user interface in And
 * Realization of an interactive prototyping to be able to observe in a more realistic way how the application will be.
 	* To validate this issue, will be is required an interactive prototype.
 
+       ✅ [interactive prototype](https://marvelapp.com/1afb6fd6/screen/49797520)
+       ✅ [Diagram and views](https://drive.google.com/drive/folders/1lYGo9a9NUEL-RwgC_-IX3al7Dy5gQl1u?usp=sharing)
+
+
 **Develop a android project**
 * Creation of the Android project, taking into account the properties previously discussed with the team such as minimum SDK version.
 	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / android-project repository.
