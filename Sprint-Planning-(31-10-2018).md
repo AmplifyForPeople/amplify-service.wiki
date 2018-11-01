@@ -39,6 +39,8 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the Android project, taking into account the properties previously discussed with the team such as minimum SDK version.
 	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / android-project repository.
 
+       ✅ [Android project](https://github.com/AmplifyForPeople/android-project)
+
 **Android project synch**
 * Synchronization of the android project by all the team members.
 	* To validate this issue, is necessary to execute with the emulator the WelcomeActivity without any error of execution.
