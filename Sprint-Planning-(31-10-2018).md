@@ -49,6 +49,8 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the Welcome screen design, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
 
+       ✅ [Branch with the issue](https://github.com/AmplifyForPeople/android-project/commits/franco_branch)
+
 **Create the Description screen**
 * Creation of the description screen, according to the design established in previous issues.
 	* To validate this issue,  is necessary to add the activity in the repository.
