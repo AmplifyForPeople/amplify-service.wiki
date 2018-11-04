@@ -32,14 +32,14 @@
 Act1:
 
 'zip' including:
-* [ ] Technical document
+* [X] Technical document
 * [X] Requirements
 * [X] Main use cases
 * [X] General architecture
-* [ ] Data model (class diagram)
-* [ ] Product backlog
-* [ ] Sprint backlog tasks + dedication time to each one (an estimation)
-* [ ] Main screens design mockup
+* [X] Data model (class diagram)
+* [X] Product backlog
+* [X] Sprint backlog tasks + dedication time to each one (an estimation)
+* [X] Main screens design mockup
 * [X] Navigation schema between activities
 
 Act2:
