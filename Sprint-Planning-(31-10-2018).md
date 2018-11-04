@@ -12,7 +12,7 @@
 
 In this sprint will work the design of the first graphical user interface in Android. This has been decided to apply the following issues. 
 
-[insert image when issues are created]
+![Sprint 1](https://github.com/AmplifyForPeople/Library/blob/master/Sprint1.png?raw=true)
 
 **Generate the first sketch**
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
