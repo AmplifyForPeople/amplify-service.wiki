@@ -55,22 +55,32 @@ In this sprint will work the design of the first graphical user interface in And
 * Creation of the description screen, according to the design established in previous issues.
 	* To validate this issue,  is necessary to add the activity in the repository.
 
+       ✅ [Branch with the issue](https://github.com/AmplifyForPeople/android-project/tree/description-screen)
+
 **Create the login screen**
 * Creation of the login screen, according to the design established in previous issues.
 	* To validate this issue,  is necessary to add the activity in the repository.
+
+       ✅ [Branch with the issue](https://github.com/AmplifyForPeople/android-project/tree/loggin_screen)
 
 **Create the terms and conditions screen**
 * Creation of the terms and conditions screen, according to the design established in previous issues.
 	* To validate this issue,  is necessary to add the activity in the repository.
 
+       ✅ [Branch with the issue](https://github.com/AmplifyForPeople/android-project/tree/terms-and-conditions)
+
 **Create the register screens**
 * Creation of the register screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
+
+       ✅ [Branch with the issue](https://github.com/AmplifyForPeople/android-project/tree/loggin_screen)
 
 **Create the main screens (Discover, Amplify Site & Profile)**
 * epic issue
 * Creation of the main screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository.
+
+       ✅ [Branch with the issue](https://github.com/AmplifyForPeople/android-project/tree/main-activity)
 
 **Review of all the screens**
 * Validate the screens and re-factor code.
