@@ -27,8 +27,31 @@
 ## Sprint Retrospective :thinking: :ok_hand: 
 
 ## Delivers :factory: :date: 
-### Sprint 0
-### Sprint 1
+### Sprint 0 + 1
+
+Act1:
+
+'zip' including:
+* [ ] Technical document
+* [X] Requirements
+* [X] Main use cases
+* [X] General architecture
+* [ ] Data model (class diagram)
+* [ ] Product backlog
+* [ ] Sprint backlog tasks + dedication time to each one (an estimation)
+* [ ] Main screens design mockup
+* [X] Navigation schema between activities
+
+Act2:
+
+Main screenshot files (running app in device or emulator) and  your github code link. You will have ten minuts to show and explain the prototype and then we will ask you some questions.
+
+* [ ] Screenshot of running app
+* [ ] Github link
+* [X] Demo preparation
+
+18.05-Amplify
+
 ### Sprint 2
 ### Sprint 3
 ### Sprint 4
