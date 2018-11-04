@@ -27,6 +27,8 @@ For validation, it will be expected to obtain a document containing all the iden
 * It is important for planning that we correctly define the "User case" to clarify the solution.
     * It is expected to obtain a document where the "User Cases" are clearly defined and identified.
 
+    ✅ [Document with the User Cases](https://docs.google.com/document/d/1sART3K5Yo_5GxART5Q0zrmpsDW3A0LM6cPyrxk0RDp4/edit?usp=sharing)
+
 **Definition of the Data Model**
 * It has to define and specify the data that the applications that comfort the solution must have in permanent memory (BD) and which will be consulted (expected DTO). For the validation of this point you will expect to obtain the following documents:
 
