@@ -21,6 +21,8 @@ For validation, it will be expected to obtain a document containing all the iden
 **Uses Cases**
 * It is necessary to clearly define the use cases of the application in the most unambiguous way to understand the points necessary to reach a solution. It is expected to obtain a document detailing all these detailed use cases.
 
+    ✅ [Document with uses Cases](https://docs.google.com/document/d/1-ztqdizLQmmWYQejqKVKQrQS3LklNhVmA3-6I7aJjpc/edit?usp=sharing)
+
 **Define the backlog (User Cases)**
 * It is important for planning that we correctly define the "User case" to clarify the solution.
     * It is expected to obtain a document where the "User Cases" are clearly defined and identified.
