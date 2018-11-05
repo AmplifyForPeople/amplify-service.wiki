@@ -2,6 +2,17 @@
 
 https://www.android.com/
 
+### Requirements
+
+* Android SDK Compile: **28** 
+* Min SDK Version: **19 (KitKat)** 
+* Latest Android SDK tools
+* Latest Android platform tools
+* Android Support Repository
+* Android Support Library 28.0.0
+
+  📗 [Android Repository ](https://github.com/AmplifyForPeople/android-project)
+
 # Angular
 
 https://angular.io/
