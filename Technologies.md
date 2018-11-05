@@ -11,7 +11,7 @@ https://www.android.com/
 * Android Support Repository
 * Android Support Library 28.0.0
 
-  📗 [Android Repository ](https://github.com/AmplifyForPeople/android-project)
+ 📗 [Android Repository ](https://github.com/AmplifyForPeople/android-project)
 
 # Angular
 
