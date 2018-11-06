@@ -20,7 +20,7 @@
 
 _Sergi: En el sprint 0 el equipo empezó a trabajar desde el primer día, aun así  el primer Sprint-Burn Down no muestra la realidad. Esto es debido a  que la herramienta de coordinación no se empezó a usar hasta medios del sprint 0  (cuando se decidió la misma).
 
-Personalmente como el Scrum Master del sprint 0 he de decir que el ritmo de trabajo  no fue suficiente para completar todas las tareas previstas, por lo que tuvimos que alargar el sprint 2 días,. Por lo que en un futuro procurare hacer una mejor planificación teniendo mas en cuenta el perfil del equipo y procurando una mejor asignación de tareas._
+Personalmente cómo el Scrum Master del sprint 0 he de decir que el ritmo de trabajo  no fue suficiente para completar todas las tareas previstas, por lo que tuvimos que alargar el sprint 2 días. Por lo que en un futuro procuraré hacer una mejor planificación teniendo más en cuenta el perfil del equipo y procurando una mejor asignación de tareas._
 
 ![Sprint-1 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Sprint%201.png?raw=true)
 
