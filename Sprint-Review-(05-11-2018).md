@@ -29,7 +29,11 @@ _Franco: En este sprint hemos podido ver qué el equipo comenzó a trabaja de un
 ## Burn-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![Sprint 0 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release%20Report%20-%20Sprint%200.png?raw=true)
+
+[DESCRIPTION GOES HERE]
+
+![Sprint 1 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release%20Report%20-%20Sprint%201.png?raw=true)
 
 [DESCRIPTION GOES HERE]
 
