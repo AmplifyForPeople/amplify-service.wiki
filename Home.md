@@ -24,6 +24,8 @@
 
 ## Sprint reviews :radio: :raised_hands: 
 
+[Sprint Review (05-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(05-11-2018))
+
 ## Sprint Retrospective :thinking: :ok_hand: 
 
 ## Delivers :factory: :date: 
