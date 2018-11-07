@@ -43,13 +43,13 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Search favorite songs | El usuario podrá buscar sus canciones favoritas  |  
-| Avoid recursive views  |  Evitar que se abran pestañas recursivas "sobre canciones similares"  |
-| Tutorial after first set up  | Poder ver el tutorial en cualquier moment en la aplicación  |
-| Access without registration |  Poder acceder a la aplicación sin hacer un registro en ella |
-| Tips of the day  |  Poder ofrecer al usuario "tips of the day" del mundo Amplify o de la música | 
-| Ownership of the Songs  |  Tener en cuenta quién es el propietario de la música i quién reproduce esta |
-| Mandatory fields in the profile  |  Tener en cuenta que campos son obligatorios en el registro |
+| Search favorite songs | The user would be able to search their favorite songs  |  
+| Avoid recursive views  |  Avoid recursive tabs from opening "about similar songs"  |
+| Tutorial after first set up  | Be able to use the tutorial in any moment in the application   |
+| Access without registration |  Be able to log into the plication with out a registered account |
+| Tips of the day  |  Be able to offer the user "tips of the day" about the world of Amplify or the music |  
+| Ownership of the Songs  |  Take into account the ownership of the music and who reproduce it  |
+| Mandatory fields in the profile  |  Take into account the mandatory fields in the user's profile  |
 | ? Get Genres from the API  |  Task Description |
 | ? Get Songs from the API  |  Task Description |
 | ? Get Favorite songs in the API  |  Task Description |
