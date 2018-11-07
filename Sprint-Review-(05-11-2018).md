@@ -43,6 +43,13 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description |
+| Search favorite songs | El usuario podra buscar sus canciones favoritas  |  
+| Avoid recursive views  |  Task Description  |
+| Tutorial after first set up  |  Task Description |
+| Access without registration |  Task Description |
+| Tips of the day  |  Task Description | 
+| Ownership of the Songs  |  Task Description |
+| Mandatory fields in the profile  |  Task Description |
+| ? Get Genres from the API  |  Task Description |
+| ? Get Songs from the API  |  Task Description |
+| ? Get Favorite songs in the API  |  Task Description |
