@@ -45,6 +45,9 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Tutorial after first set up  | Be able to use the tutorial in any moment in the application   |
 | Access without registration |  Be able to log into the plication with out a registered account |
 | Tips of the day  |  Be able to offer the user "tips of the day" about the world of Amplify or the music |  
-| Ownership of the Songs  |  Take into account the ownership of the music and who reproduce it  |
-| Mandatory fields in the profile  |  Take into account the mandatory fields in the user's profile  |
-| Get Genres, songs and Favorite songs from the API*  |  Task Description |
+
+**Doubts that have arisen during the Sprint Review**
+
+* Ownership of the Songs
+* Mandatory fields in the profile
+* Genres, songs and Favorite songs from the API
