@@ -2,9 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Sergi López   |  Developer	|   
+| Kevin García  |  Developer	|  
+| Franco Friz   |  Scrum master |
+| Arnau Diaz	|  Developer	|    
 
 ## Retrospective Overview 
 
