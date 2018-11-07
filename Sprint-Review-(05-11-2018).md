@@ -47,6 +47,4 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Tips of the day  |  Be able to offer the user "tips of the day" about the world of Amplify or the music |  
 | Ownership of the Songs  |  Take into account the ownership of the music and who reproduce it  |
 | Mandatory fields in the profile  |  Take into account the mandatory fields in the user's profile  |
-| ? Get Genres from the API  |  Task Description |
-| ? Get Songs from the API  |  Task Description |
-| ? Get Favorite songs in the API  |  Task Description |
+| Get Genres, songs and Favorite songs from the API*  |  Task Description |
