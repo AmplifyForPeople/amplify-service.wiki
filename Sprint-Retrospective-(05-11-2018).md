@@ -11,16 +11,17 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |   
-| XXXXX |  Description of the identified issue in the team/management/development |  
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Kevin García  | Mejorar la comunicación  con el equipo  |   
+| Arnau Diaz |  Ampliar sus conocimientos sobre los fundamentos de android  |  
+| Sergi López |  Mejorar la utilización de tipos de layout y sus propiedades en Android |
+| Franco Friz |  Mejorar las buenas prácticas en Java | 
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
+| Afinidad con el equipo  | Tener más daily meetings para poder conocer a los integrantes en el equipo |   
+| Aprender fundamentos de Android |  Cursar: [Android Developer Fundamentals (Version 2)](https://developer.android.com/courses/fundamentals-training/overview-v2)   |  
 | Action 3 |  Description of the action to overcome the identified issues  |
 
 ## Next Sprint Team Organization
