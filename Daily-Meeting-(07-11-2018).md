@@ -2,10 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Kevin  |  |   
+| Kevin  | null |   
 | Sergi  |  Developer    |  
 | Franco |  Developer    |  
-| Arnau  |     |  
+| Arnau  |   null  |  
 
 
 ## Actions
