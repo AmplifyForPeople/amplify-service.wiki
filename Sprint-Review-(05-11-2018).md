@@ -14,13 +14,11 @@
 
 ## Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
 ![Sprint-0 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Sprint%200.png?raw=true)
 
-_Sergi: En el sprint 0 el equipo empezó a trabajar desde el primer día, aun así  el primer Sprint-Burn Down no muestra la realidad. Esto es debido a  que la herramienta de coordinación no se empezó a usar hasta medios del sprint 0  (cuando se decidió la misma)._
+_Sergi: In Sprint 0 the team started working from the first day, but the first Sprint Burn-Down shows a distorted view of the reality. This is because we didn't use the coordination tool until half of the sprint (when it was decided)._
 
-_Personalmente cómo el Scrum Master del sprint 0 he de decir que el ritmo de trabajo  no fue suficiente para completar todas las tareas previstas, por lo que tuvimos que alargar el sprint 2 días. Por lo que en un futuro procuraré hacer una mejor planificación teniendo más en cuenta el perfil del equipo y procurando una mejor asignación de tareas._
+_Personally, how the Scrum Master sprint 0 I could say that the pace of work was not enough to complete all the planned tasks, so we had to extend the sprint 2 days. So in the future I will try to do a better planning taking into account the profile of the team and trying a better assignment of tasks._
 
 ![Sprint-1 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Sprint%201.png?raw=true)
 
