@@ -11,10 +11,10 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Kevin García  | Mejorar la comunicación  con el equipo  |   
-| Arnau Diaz |  Ampliar sus conocimientos sobre los fundamentos de android  |  
-| Sergi López |  Mejorar la utilización de tipos de layout y sus propiedades en Android |
-| Franco Friz |  Mejorar la gestión de las tareas con cargas más equitativas | 
+| Kevin García | Improve communication with the team |   
+Arnau Díaz | Expand his knowledge beyond the basics of android |  
+Sergi López | Improve the use of layout types and their properties in Android |
+Franco Friz | Improve management of tasks with more equitable burdens for each member | 
 
 ## Restrospective Actions
 
