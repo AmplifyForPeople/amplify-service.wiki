@@ -4,7 +4,7 @@
 |---|---|
 | Kevin  | Developer  |   
 | Sergi  |  Developer    |  
-| Franco |  Scrum Master    |  
+| Franco |  Developer    |  
 | Arnau  |  Developer    |  
 
 
