@@ -35,7 +35,7 @@ _Franco: En este sprint hemos podido ver qué el equipo comenzó a trabaja de un
 
 ![Sprint 1 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release%20Report%20-%20Sprint%201.png?raw=true)
 
-_Franco: Sin duda en este sprint comenzamos muy fuertes, acabando tareas de manera adelantada (teníamos poco tiempo).Sin duda igual podríamos haber llevado una metodología más flexible y relajada, supongo que era por el hecho de no vernos hasta el último día trabajando en las tareas. Creo que para los próximos sprints seria mas adecuado llevar un trabajo más duradero y diario y no tan pesado y corto._
+_Franco: Sin duda en este sprint comenzamos muy fuertes, acabando tareas de manera adelantada (teníamos poco tiempo).Sin duda igual podríamos haber llevado una metodología más flexible y relajada, supongo que era por el hecho de no vernos hasta el último día trabajando en las tareas. Creo que para los próximos sprints seria mas adecuado llevar un trabajo más duradero y con poca carga diaria y no tan pesado y corto. Hemos hecho grandes avances con el primer prototipado en android gracias a este sprint._
 
 ## Client Improvements 
 
