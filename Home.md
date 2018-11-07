@@ -22,6 +22,8 @@
 
 [Daily Meeting (02-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(02-11-2018))
 
+[Daily Meeting (07-11-2018](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(07-11-2018))
+
 ## Sprint reviews :radio: :raised_hands: 
 
 [Sprint Review (05-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(05-11-2018))
@@ -50,8 +52,8 @@ Act2:
 
 Main screenshot files (running app in device or emulator) and  your github code link. You will have ten minuts to show and explain the prototype and then we will ask you some questions.
 
-* [ ] Screenshot of running app
-* [ ] Github link
+* [X] Screenshot of running app
+* [X] Github link
 * [X] Demo preparation
 
 18.05-Amplify
