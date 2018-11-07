@@ -21,7 +21,7 @@ Franco Friz | Improve management of tasks with more equitable burdens for each m
 | Action  | Description |  
 |---|---|
 |Affinity with the team | To have more daily meetings to be able to know the members in the team |   
-|Android Developer Fundamentals [Android Developer Fundamentals (Version 2)](): Android Developer Fundamentals (Version 2)](https://developer.android.com/courses/fundamentals-training/overview-v2) |  
+| Aprender fundamentos de Android |  Cursar: [Android Developer Fundamentals (Version 2)](https://developer.android.com/courses/fundamentals-training/overview-v2)   |  
 |Efficient Task Management | Discuss in a deeper way with the team the tasks that will be developed in future sprints |
 
 ## Next Sprint Team Organization
