@@ -14,7 +14,7 @@
 | Kevin García  | Mejorar la comunicación  con el equipo  |   
 | Arnau Diaz |  Ampliar sus conocimientos sobre los fundamentos de android  |  
 | Sergi López |  Mejorar la utilización de tipos de layout y sus propiedades en Android |
-| Franco Friz |  Mejorar las buenas prácticas en Java | 
+| Franco Friz |  Mejorar la gestión de las tareas con cargas más equitativas | 
 
 ## Restrospective Actions
 
@@ -22,7 +22,7 @@
 |---|---|
 | Afinidad con el equipo  | Tener más daily meetings para poder conocer a los integrantes en el equipo |   
 | Aprender fundamentos de Android |  Cursar: [Android Developer Fundamentals (Version 2)](https://developer.android.com/courses/fundamentals-training/overview-v2)   |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Gestión de Tareas eficiente |  Debatir de una manera más profunda con el equipo las tareas que se desarrollarán en los futuros sprints  |
 
 ## Next Sprint Team Organization
 
