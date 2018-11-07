@@ -29,6 +29,6 @@ Franco Friz | Improve management of tasks with more equitable burdens for each m
 | Assistant  | Role  |  
 |---|---|
 | Sergi López   |  Developer	|   
-| Kevin García  | 	|  
+| Kevin García  |  Scrum master	|  
 | Franco Friz   |  Developer    |
-| Arnau Diaz	| 	|    
+| Arnau Diaz	|  Developer	|    
