@@ -22,10 +22,9 @@ _Personally, how the Scrum Master sprint 0 I could say that the pace of work was
 
 ![Sprint-1 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Sprint%201.png?raw=true)
 
-_Franco: En este sprint hemos podido ver qué el equipo comenzó a trabaja de una manera más fluida, teníamos todos los alicientes que necesitábamos en el primero para poder comenzar a desarrollar las tareas de manera eficiente. Estoy muy contento con el trabajo que se ha hecho y esto se puede reflejar en el Burn-down de este sprint_
+_Franco: In this sprint we were able to see what the team started to work in a more fluid way, we had all the incentives we needed in the first one to be able to start developing the tasks efficiently. I am very happy with the work that has been done and this can be reflected in the Burn-down of this sprint._
 
 ## Burn-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 ![Sprint 0 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release%20Report%20-%20Sprint%200.png?raw=true)
 
