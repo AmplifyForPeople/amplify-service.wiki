@@ -28,7 +28,7 @@ _Franco: In this sprint we were able to see what the team started to work in a m
 
 ![Sprint 0 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release%20Report%20-%20Sprint%200.png?raw=true)
 
-_Sergi: Referente al graphico burn-up del Sprint0 le pasa lo mismo que el grafico de burn-down del Sprint0, este no representa la realidad por la misma razón que el anterior. Por lo que mi comentario sobre la velocidad del equipo lo daré sobre la realidad y no sobre este gráfico. Referente al Sprint0 el equipo trabajo de forma bastante eficaz y de forma constante dia a dia. No obstante y como he comentado en el anterior gráfico la gran cantidad de tareas nos hizo retrasara el sprint, aun así no considero que sea por culpa del equipo en si, dado que como scrum master fije algunas tareas addicionales de documentación que nos hicieron retrasar. No obstante creo que estas tareas nos facilitaran el desarrollo de los próximos sprints._
+_Sergi: Referente al gráfico burn-up del Sprint0 le pasa lo mismo que el gráfico de burn-down del Sprint0, este no representa la realidad por la misma razón que el anterior. Por lo que mi comentario sobre la velocidad del equipo lo daré sobre la realidad y no sobre este gráfico. Referente al Sprint0 el equipo trabajo de forma bastante eficaz y de forma constante día a día. No obstante y como he comentado en el anterior gráfico la gran cantidad de tareas nos hizo retrasara el sprint, aun así no considero que sea por culpa del equipo en si, dado que como scrum master fije algunas tareas adicionales de documentación que nos hicieron retrasar. No obstante creo que estas tareas nos facilitaran el desarrollo de los próximos sprints._
 
 ![Sprint 1 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release%20Report%20-%20Sprint%201.png?raw=true)
 
@@ -46,7 +46,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Access without registration |  Be able to log into the plication with out a registered account |
 | Tips of the day  |  Be able to offer the user "tips of the day" about the world of Amplify or the music |  
 
-**Doubts that have arisen during the Sprint Review**
+**Doubts to be resolved by the team that have arisen during the sprint review**
 
 * Ownership of the Songs
 * Mandatory fields in the profile
