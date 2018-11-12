@@ -21,7 +21,7 @@
 |T|Review and complete client requirements.|Arnau|14-11-2018|
 |T|Review and complete client Use case.|Franco|14-11-2018|
 |T|Review and complete client User Stories.|Sergi|14-11-2018|
-
+|T|Review and close pull Android requests|Franco|12-11-2018|
 
 T: Task
 D: Decision
