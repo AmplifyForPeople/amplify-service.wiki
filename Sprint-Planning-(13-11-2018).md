@@ -38,75 +38,75 @@ In this sprint will work the design of the first graphical web interface for the
 
 **Create register screen**
 * Creation of the register screens, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create login screen**
 * Creation of the login screens, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create log out button**
 * Creation of log out button, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create tutorial screen**
 * Creation of the tutorial screen, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Show conected users in the interface**
 * PLACEHOLDER.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Show actual playlist**
 * PLACEHOLDER.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 
 **Create local info screen**
 * PLACEHOLDER.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create client profile screen**
 * Creation of the client profile screen, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create genre preference screen**
 * Creation of the genre preference screen, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 
 **Create Statistics screen**
 * Creation of the Statistics screens, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create Terms and Conditions screen**
 * Creation of the Terms and Conditions screen, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create Payment screen**
 * Creation of the Payment screens, according to the design established in previous issues.
-	* o validate this issue, is necessary to add the activity in the repository 
+	* To validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
