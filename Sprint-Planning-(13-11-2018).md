@@ -32,14 +32,84 @@ In this sprint will work the design of the first graphical web interface for the
 
 **Java Enterprise Setup**
 * PLACEHOLDER.
-	* To validate this issue, will be required 
+	* To validate this issue, will be required an EAR file with all the Web service configuration.
 
        ✅ [Java Enterprise Setup]
 
+**Create register screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create login screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create log out button**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create tutorial screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Show conected users in the interface**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Show actual playlist**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
 
 
-**Review of all the screens**
-* Validate the screens and re-factor code.
+**Create local info screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create client profile screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create preference screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+
+**Create Statistics screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create Terms and Conditions screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
+**Create Payment screen**
+* PLACEHOLDER.
+	* o validate this issue, is necessary to add the activity in the repository 
+
+       ✅ [Branch with the issue]
+
 
 | Team Member  | Overall Task Description  |  
 |---|---|
