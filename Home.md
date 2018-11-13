@@ -13,6 +13,8 @@
 [Sprint Planning (23-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(23-10-2018))
 
 [Sprint Planning (31-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(31-10-2018))
+
+[Sprint Planning (13-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Planning-(13-11-2018))
 ## Daily Meeting :mega: :raising_hand_man: 
 [Daily Meeting (24-10-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(24-10-2018))
 
