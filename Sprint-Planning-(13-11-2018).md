@@ -12,8 +12,6 @@
 
 In this sprint will work the design of the first graphical web interface for the client and prepare the web service. This has been decided to apply the following issues. 
 
-![Sprint 2](https://github.com/AmplifyForPeople/Library/blob/master/Sprint1.png?raw=true)
-
 **Generate User Cases for he Client**
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
 	* To validate this issue, will be required a hand-made sketch.
