@@ -37,25 +37,25 @@ In this sprint will work the design of the first graphical web interface for the
        ✅ [Java Enterprise Setup]
 
 **Create register screen**
-* PLACEHOLDER.
+* Creation of the register screens, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create login screen**
-* PLACEHOLDER.
+* Creation of the login screens, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create log out button**
-* PLACEHOLDER.
+* Creation of log out button, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create tutorial screen**
-* PLACEHOLDER.
+* Creation of the tutorial screen, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
@@ -80,32 +80,32 @@ In this sprint will work the design of the first graphical web interface for the
        ✅ [Branch with the issue]
 
 **Create client profile screen**
-* PLACEHOLDER.
+* Creation of the client profile screen, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
-**Create preference screen**
-* PLACEHOLDER.
+**Create genre preference screen**
+* Creation of the genre preference screen, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 
 **Create Statistics screen**
-* PLACEHOLDER.
+* Creation of the Statistics screens, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create Terms and Conditions screen**
-* PLACEHOLDER.
+* Creation of the Terms and Conditions screen, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
 
 **Create Payment screen**
-* PLACEHOLDER.
+* Creation of the Payment screens, according to the design established in previous issues.
 	* o validate this issue, is necessary to add the activity in the repository 
 
        ✅ [Branch with the issue]
@@ -113,7 +113,7 @@ In this sprint will work the design of the first graphical web interface for the
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  | Generate the first sketch, Android project synch, Create the Description screen, Validate the screens and re-factor code  |
-| Sergi López  |  Android project synch, Create the login screen, Create the register screens, Create the main screens, Validate the screens  |   
-| Kevin García |  Android project synch, Create the terms and conditions screen, Validate the screens  |  
-| Franco Friz |   Generate the first sketch, Generate an interactive prototype, develop a android project, Android project synch, Create presentation screen, Create the main screens, Validate the screens  |
+| Arnau Díaz  |   |
+| Sergi López  |    |   
+| Kevin García |    |  
+| Franco Friz |    |
