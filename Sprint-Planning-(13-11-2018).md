@@ -60,8 +60,8 @@ In this sprint will work the design of the first graphical web interface for the
 
        :black_square_button: [Branch with the issue]
 
-**Create tutorial screen**
-* Creation of the tutorial screen, according to the design established in previous issues.
+**Create guide screen**
+* Creation of the guide screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
        :black_square_button: [Branch with the issue]
