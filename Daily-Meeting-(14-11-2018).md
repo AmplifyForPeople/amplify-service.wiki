@@ -10,7 +10,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-|Small|New Requirements|Sergi|We have detected new requirements for the use cases|
+|Small|New Requirements|Sergi|We have detected new requirements for the use cases: Multimedia Player|
 
 
 ## Actions
