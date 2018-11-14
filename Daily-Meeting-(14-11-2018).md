@@ -10,8 +10,8 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-|Small|New Requirements|Sergi|We have detected new requirements for the use cases: Multimedia Player for Web Client|
-|Small|New Requirements|Sergi|We have detected new requirements for the use cases: Amplify Sites for Web Client|
+|Small|New Requirements|Sergi|We have detected new requirements: Multimedia Player for Web Client|
+|Small|New Requirements|Sergi|We have detected new requirements: Amplify Sites for Web Client|
 
 
 ## Actions
