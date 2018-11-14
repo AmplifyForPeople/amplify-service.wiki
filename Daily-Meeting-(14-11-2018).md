@@ -7,6 +7,10 @@
 | Franco Friz |  Developer    |  
 | Arnau  Díaz |   Developer  |  
 
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|Small|New Requirements|Sergi|We have detected new requirements for the use cases|
 
 
 ## Actions
