@@ -69,5 +69,16 @@ Main screenshot files (running app in device or emulator) and  your github code 
 18.05-Amplify
 
 ### Sprint 2
+
+Zip file with documentation. You should provide the main screenshot files, the ear file (with source code) of your project and your github code link. You will have ten minuts to show and explain the prototype and then we will ask you some questions.
+
+* [X] Screenshot of Angular
+* [X] Screenshot of Web Service
+* [X] EAR file
+* [X] Github link
+* [X] Demo preparation
+
+19:45-Amplify
+
 ### Sprint 3
 ### Sprint 4
