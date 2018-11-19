@@ -4,8 +4,9 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| EAR | Define the scope and localize and document the main required functionalities |   |
-| Develop Android MockUp |  Develop the android mockup to be delivered on the end of the Sprint  |  |
+| Client Uses Cases | Specify the main scenarios that the Client application would have to acquire |   |
+| Develop the Web service | Develop the Java EE project and compress it into an EAR file |   |
+| Develop Angular MockUp |  Develop the Angular mockup to be delivered on the end of the Sprint  |  |
 
 ## Burn-down Graph
 
