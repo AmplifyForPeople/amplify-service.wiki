@@ -37,7 +37,7 @@ In this sprint will work the design of the first graphical web interface for the
        ✅ [Angular Setup](https://github.com/AmplifyForPeople/amplify-client)
 
 **Java Enterprise Setup**
-* Create the Web server capable of connect with a database.
+* Create the Web server.
 	* To validate this issue, will be required an EAR file with all the Web service configuration.
 
        :black_square_button: [Java Enterprise Setup]
