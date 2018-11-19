@@ -16,7 +16,7 @@ In this sprint will work the design of the first graphical web interface for the
 * Define the use cases of the client application.
 	* To validate this issue, will be required a document with the use cases.
 
-       :black_square_button: [Hand-made sketch]
+       ✅ [Hand-made sketch] (https://github.com/AmplifyForPeople/Library/blob/master/clientWeb-sketch_1.jpg)
 
 **Draw an Sketch for the Web**
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
