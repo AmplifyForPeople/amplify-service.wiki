@@ -18,7 +18,7 @@ In this sprint will work the design of the first graphical web interface for the
 * Define the use cases of the client application.
 	* To validate this issue, will be required a document with the use cases.
 
-       ✅ [Uses Cases]
+       ✅ [Uses Cases](https://docs.google.com/document/d/1FPuAcya7IYgBQquj4FUAA_osBEdW5O3kMvYAtkR5rEQ/edit?usp=sharing)
 
 **Draw an Sketch for the Web**
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
