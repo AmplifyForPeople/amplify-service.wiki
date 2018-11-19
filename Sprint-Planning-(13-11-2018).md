@@ -48,25 +48,25 @@ In this sprint will work the design of the first graphical web interface for the
 * Creation of the register screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue]
+       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/62)
 
 **Create login screen**
 * Creation of the login screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue]
+       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/63)
 
 **Create log out button**
 * Creation of log out button, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue]
+       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/64)
 
 **Create guide screen**
 * Creation of the guide screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue]
+       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/65)
 
 **Show conected users in the interface**
 * Show the list of users connected to the client.
@@ -85,7 +85,7 @@ In this sprint will work the design of the first graphical web interface for the
 *  Creation of the local info screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue]
+       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/68)
 
 **Create client profile screen**
 * Creation of the client profile screen, according to the design established in previous issues.
@@ -97,7 +97,7 @@ In this sprint will work the design of the first graphical web interface for the
 * Creation of the genre preference screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue]
+       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/70)
 
 
 **Create Statistics screen**
@@ -110,7 +110,7 @@ In this sprint will work the design of the first graphical web interface for the
 * Creation of the Terms and Conditions screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-        :black_square_button: [Issue]
+        :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/72)
 
 **Create Payment screen**
 * Creation of the Payment screens, according to the design established in previous issues.
