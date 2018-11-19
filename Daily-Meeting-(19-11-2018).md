@@ -11,9 +11,9 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-|T|Angular Setup done|Arnau|19-11-2018|
-|T|Hand made Sketch for the Web Client.|Franco - Arnau|19-11-2018|
-|T|Prototype for the Web Client.|Franco|19-11-2018|
+|T| Redesign Screens for the Web Client |Arnau and Franco|19-11-2018|
+|T| Close old issues |Kevin|19-11-2018|
+|T| Finish Uses Cases |Sergi|19-11-2018|
 
 T: Task
 D: Decision
