@@ -31,8 +31,8 @@ In this sprint will work the design of the first graphical web interface for the
        :black_square_button: [Interactive Prototype]
 
 **Angular Setup**
-* PLACEHOLDER.
-	* To validate this issue, will be required PLACEHOLDER. 
+* Realization of first draft for the Client GUI.
+	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / amplify-client repository. 
 
        :black_square_button: [Angular Setup]
 
