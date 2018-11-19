@@ -1,0 +1,20 @@
+# Daily Meeting: 19/11/2018
+
+| Assistant  | Role  |  
+|---|---|
+| Kevin García | Scrum Master |   
+| Sergi López |  Developer    |  
+| Franco Friz |  Developer    |  
+| Arnau  Díaz |   Developer  |  
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|T|Angular Setup done|Arnau|19-11-2018|
+|T|Hand made Sketch for the Web Client.|Franco - Arnau|19-11-2018|
+|T|Prototype for the Web Client.|Franco|19-11-2018|
+
+T: Task
+D: Decision
+I: Information
