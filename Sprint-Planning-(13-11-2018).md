@@ -16,25 +16,25 @@ In this sprint will work the design of the first graphical web interface for the
 * Define the use cases of the client application.
 	* To validate this issue, will be required a document with the use cases.
 
-       ✅ [Hand-made sketch](https://github.com/AmplifyForPeople/Library/blob/master/clientWeb-sketch_1.jpg)
+       ✅ [Uses Cases]
 
 **Draw an Sketch for the Web**
 * Generate the first sketch by hand. Will work with the documentation of the Sprint 0.
 	* To validate this issue, will be required a hand-made sketch.
 
-       :black_square_button: [Hand-made sketch]
+       ✅ [Hand-made sketch](https://github.com/AmplifyForPeople/Library/blob/master/clientWeb-sketch_1.jpg)
 
 **Generate an interactive prototype**
 * Realization of an interactive prototyping to be able to observe in a more realistic way how the application will be. 
 	* To validate this issue, will be required an interactive prototype.
 
-       :black_square_button: [Interactive Prototype]
+       ✅ [Interactive Prototype](https://github.com/AmplifyForPeople/Library/blob/master/PrototypeClient.png)
 
 **Angular Setup**
 * Realization of first draft for the Client GUI.
 	* To validate this issue, it is necessary to add the project to the AmplifyForPeople / amplify-client repository. 
 
-       :black_square_button: [Angular Setup]
+       ✅ [Angular Setup](https://github.com/AmplifyForPeople/amplify-client)
 
 **Java Enterprise Setup**
 * Create the Web server capable of connect with a database.
