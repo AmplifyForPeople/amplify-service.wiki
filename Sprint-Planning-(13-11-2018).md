@@ -10,6 +10,8 @@
 
 ## Sprint Planning Overview
 
+![Sprint 2](https://github.com/AmplifyForPeople/Library/blob/master/Issues-Sprint2.png?raw=true)
+
 In this sprint will work the design of the first graphical web interface for the client and prepare the web service. This has been decided to apply the following issues. 
 
 **Generate User Cases for the Client**
