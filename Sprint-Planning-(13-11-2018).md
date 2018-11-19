@@ -46,75 +46,75 @@ In this sprint will work the design of the first graphical web interface for the
 * Creation of the register screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       :black_square_button: [Issue]
 
 **Create login screen**
 * Creation of the login screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       :black_square_button: [Issue]
 
 **Create log out button**
 * Creation of log out button, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       :black_square_button: [Issue]
 
 **Create guide screen**
 * Creation of the guide screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       :black_square_button: [Issue]
 
 **Show conected users in the interface**
 * Show the list of users connected to the client.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/66)
 
 **Show actual playlist**
 * Show the list of song of the actual playlist of the local, and the song which is playing right now.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/67)
 
 
 **Create local info screen**
 *  Creation of the local info screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       :black_square_button: [Issue]
 
 **Create client profile screen**
 * Creation of the client profile screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/69)
 
 **Create genre preference screen**
 * Creation of the genre preference screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       :black_square_button: [Issue]
 
 
 **Create Statistics screen**
 * Creation of the Statistics screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/71)
 
 **Create Terms and Conditions screen**
 * Creation of the Terms and Conditions screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-        :black_square_button: [Branch with the issue]
+        :black_square_button: [Issue]
 
 **Create Payment screen**
 * Creation of the Payment screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Branch with the issue]
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/73)
 
 
 | Team Member  | Overall Task Description  |  
