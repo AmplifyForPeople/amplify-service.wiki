@@ -121,7 +121,7 @@ In this sprint will work the design of the first graphical web interface for the
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  |   |
-| Sergi López  |    |   
+| Arnau Díaz  |   Hand sketch Web Client, Creation of the Angular screens: |
+| Sergi López  | Uses Cases for Web Client, Java EE Setup, Creation of the Angular screens:   |   
 | Kevin García |    |  
-| Franco Friz |    |
+| Franco Friz |  Hand sketch Web Client, Prototype Web Client, Creation of the Angular screens: |
