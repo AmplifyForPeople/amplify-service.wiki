@@ -42,31 +42,31 @@ In this sprint will work the design of the first graphical web interface for the
 * Create the Web server.
 	* To validate this issue, will be required an EAR file with all the Web service configuration.
 
-       :black_square_button: [Java Enterprise Setup]
+       ✅ [Java Enterprise Setup]
 
 **Create register screen**
 * Creation of the register screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/62)
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/62)
 
 **Create login screen**
 * Creation of the login screens, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/63)
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/63)
 
 **Create log out button**
 * Creation of log out button, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/64)
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/64)
 
 **Create guide screen**
 * Creation of the guide screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/65)
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/65)
 
 **Show conected users in the interface**
 * Show the list of users connected to the client.
@@ -85,7 +85,7 @@ In this sprint will work the design of the first graphical web interface for the
 *  Creation of the local info screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/68)
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/68)
 
 **Create client profile screen**
 * Creation of the client profile screen, according to the design established in previous issues.
@@ -97,7 +97,7 @@ In this sprint will work the design of the first graphical web interface for the
 * Creation of the genre preference screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-       :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/70)
+       ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/70)
 
 
 **Create Statistics screen**
@@ -110,7 +110,7 @@ In this sprint will work the design of the first graphical web interface for the
 * Creation of the Terms and Conditions screen, according to the design established in previous issues.
 	* To validate this issue, is necessary to add the activity in the repository 
 
-        :black_square_button: [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/72)
+        ✅ [Issue](https://github.com/AmplifyForPeople/amplify-service/issues/72)
 
 **Create Payment screen**
 * Creation of the Payment screens, according to the design established in previous issues.
@@ -121,7 +121,7 @@ In this sprint will work the design of the first graphical web interface for the
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  |   Hand sketch Web Client, Creation of the Angular screens: |
-| Sergi López  | Uses Cases for Web Client, Java EE Setup, Creation of the Angular screens:   |   
-| Kevin García |    |  
-| Franco Friz |  Hand sketch Web Client, Prototype Web Client, Creation of the Angular screens: |
+| Arnau Díaz  |   Hand sketch Web Client, Creation of the Angular screens:Payment,Login, Registration,Profile,guide, Log out, Statistics, Genre, playlist, connected users |
+| Sergi López  | Uses Cases for Web Client, Java EE Setup, Creation of the Angular screens: Info  |   
+| Kevin García |  Creation of the Angular screens: Registration  |  
+| Franco Friz |  Hand sketch Web Client, Prototype Web Client, Creation of the Angular screens: Login, Registration, Log Out, Terms and conditions|
