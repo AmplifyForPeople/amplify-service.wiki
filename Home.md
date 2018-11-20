@@ -74,7 +74,7 @@ Main screenshot files (running app in device or emulator) and  your github code 
 
 Zip file with documentation. You should provide the main screenshot files, the ear file (with source code) of your project and your github code link. You will have ten minuts to show and explain the prototype and then we will ask you some questions.
 
-* [X] Screenshot of Web Service
+* [X] Screenshot of Web Clien
 * [X] EAR file
 * [X] Github link
 * [X] Demo preparation
