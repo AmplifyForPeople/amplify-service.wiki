@@ -22,12 +22,10 @@ _Kevin: As previously mentioned, the realization of the angular main page and it
 
 ## Client Improvements 
 
-For the conclusions we need to reflect improvement points reflected by our customer. 
-
-| Client Improvement  | Description |  
-|---|---| 
+In this sprint the client has not suggested many changes but he has expressed that he would have liked to see more about our web server.
 
 **Doubts to be resolved by the team that have arisen during the sprint review**
 
 * Utility of the application
 * Tool or package use to show the Statistics
+* How many users use the app in a establishment
