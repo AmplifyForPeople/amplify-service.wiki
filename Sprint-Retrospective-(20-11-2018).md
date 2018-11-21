@@ -12,9 +12,9 @@
 | Team Member  | Issue Found  |  
 |---|---|
 Kevin García | Improve the management of the proyect's issues |   
-Arnau Díaz | |  
-Sergi López |  |
-Franco Friz | | 
+Arnau Díaz | Learn how to configure java EE |  
+Sergi López | Punctuality for the daily meetings |
+Franco Friz | Expand his knowledge beyond the basics of Angular| 
 
 ## Restrospective Actions
 
