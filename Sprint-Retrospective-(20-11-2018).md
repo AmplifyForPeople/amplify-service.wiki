@@ -12,16 +12,16 @@
 | Team Member  | Issue Found  |  
 |---|---|
 Kevin García | Improve the management of the scrum's issues |   
-Arnau Díaz | E |  
-Sergi López |  |
+Arnau Díaz |  |  
+Sergi López | Better organization of tasks |
 Franco Friz |  | 
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-|More complete releases| Manage tasks so that they all receive the same amount of work and finishing |  
-| Improve Android knowledge|  Course: [Android Developer Fundamentals (Version 2)](https://developer.android.com/courses/fundamentals-training/overview-v2)   |  
+| More complete releases| Manage tasks so that they all receive the same amount of work and finishing |  
+| Varied task distribution| Make team members involved in all projects, so they can gain experience in different fields   |  
 
 ## Next Sprint Team Organization
 
