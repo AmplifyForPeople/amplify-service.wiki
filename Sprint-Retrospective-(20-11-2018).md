@@ -11,10 +11,10 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-Kevin García | Improve the management of the scrum's issues |   
-Arnau Díaz |  |  
-Sergi López | Better organization of tasks |
-Franco Friz |  | 
+Kevin García | Improve the management of the proyect's issues |   
+Arnau Díaz | |  
+Sergi López |  |
+Franco Friz | | 
 
 ## Restrospective Actions
 
