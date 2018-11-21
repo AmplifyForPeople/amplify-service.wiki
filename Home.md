@@ -44,6 +44,8 @@
 
 [Sprint Retrospective (05-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Retrospective-(05-11-2018))
 
+[Sprint Retrospective (20-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Retrospective-(20-11-2018))
+
 ## Delivers :factory: :date: 
 ### Sprint 0 + 1
 
