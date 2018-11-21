@@ -11,24 +11,23 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Kevin García | Improve communication with the team |   
-Arnau Díaz | Expand his knowledge beyond the basics of android |  
-Sergi López | Improve the use of layout types and their properties in Android |
-Franco Friz | Improve management of tasks with more equitable burdens for each member | 
+Kevin García | Improve the management of the scrum's issues |   
+Arnau Díaz | E |  
+Sergi López |  |
+Franco Friz |  | 
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-|Affinity with the team | To have more daily meetings to be able to know the members in the team |   
+|More complete releases| Manage tasks so that they all receive the same amount of work and finishing |  
 | Improve Android knowledge|  Course: [Android Developer Fundamentals (Version 2)](https://developer.android.com/courses/fundamentals-training/overview-v2)   |  
-|Efficient Task Management | Discuss in a deeper way with the team the tasks that will be developed in future sprints |
 
 ## Next Sprint Team Organization
 
 | Assistant  | Role  |  
 |---|---|
 | Sergi López   |  Developer	|   
-| Kevin García  |  Scrum master	|  
+| Kevin García  |  Developer	|  
 | Franco Friz   |  Developer    |
-| Arnau Diaz	|  Developer	|    
+| Arnau Diaz	|  Scrum master	|    
