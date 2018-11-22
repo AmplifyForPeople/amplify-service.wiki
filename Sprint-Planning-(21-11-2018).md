@@ -10,7 +10,7 @@
 
 ## Sprint Planning Overview
 
-![Sprint 2](https://github.com/AmplifyForPeople/Library/blob/master/Issues-Sprint2.png?raw=true)
+![Sprint 3](https://github.com/AmplifyForPeople/Library/blob/master/Issues-Sprint3.PNG?raw=true)
 
 In this sprint will work in the interaction of the API with the graphical web interface for the client and the android users using a datasuource and real music data. Then has been decided to apply the following issues.
 
