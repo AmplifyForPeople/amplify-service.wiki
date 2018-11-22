@@ -46,7 +46,7 @@ In this sprint will work in the interaction of the API with the graphical web in
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  |    |
-| Sergi López  | |   
-| Kevin García | |  
-| Franco Friz |  |
+| Arnau Díaz  | Angular, integration, scrum master |
+| Sergi López  | Java EE, database, coordination module |   
+| Kevin García | External api, DTO, data generation and processing |  
+| Franco Friz | Android, integration |
