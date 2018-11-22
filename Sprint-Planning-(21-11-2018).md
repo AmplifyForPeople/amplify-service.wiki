@@ -1,4 +1,4 @@
-# Sprint 3 - Integration, datasource and service (21/11/2018 -> 20/11/2018)
+# Sprint 3 - Integration, datasource and service (21/11/2018 -> 6/12/2018)
 
 | Assistant  | Role  |  
 |---|---|
