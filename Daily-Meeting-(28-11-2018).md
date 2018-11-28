@@ -12,6 +12,8 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 |T| Add new memory functionality because professor order it| all | Sprint 3
+|I| Progress with connection the webservice to the Android device | Arnau | Weekend
+|I| Modifying the recycle views to integrate the webservice | Franco | -
 
 
 T: Task
