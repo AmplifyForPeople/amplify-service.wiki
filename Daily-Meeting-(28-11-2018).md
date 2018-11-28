@@ -11,7 +11,7 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-
+|T| Add new memory functionality because professor order it| all | Sprint 3
 
 
 T: Task
