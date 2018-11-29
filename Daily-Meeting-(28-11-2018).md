@@ -14,6 +14,8 @@
 |T| Add new memory functionality because professor order it| all | Sprint 3
 |I| Progress with connection the webservice to the Android device | Arnau | Weekend
 |I| Modifying the recycle views to integrate the webservice | Franco | -
+|I| Developing the coordinator module| Kevin| -
+|I| Modifying discover views, similar song and current playing song| Franco | -
 
 
 T: Task
