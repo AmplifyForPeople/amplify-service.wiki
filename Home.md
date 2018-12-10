@@ -46,6 +46,11 @@
 
 [Daily Meeting (04-12-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(04-12-2018))
 
+[Daily Meeting (08-12-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(07-12-2018))
+
+[Daily Meeting (08-12-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Daily-Meeting-(08-12-2018))
+
+
 ## Sprint reviews :radio: :raised_hands: 
 
 [Sprint Review (05-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(05-11-2018))
