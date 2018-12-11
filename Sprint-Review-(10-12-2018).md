@@ -13,6 +13,7 @@
 
 ![Sprint-3 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Burndown-Report-Sprint3.png.PNG)
 _Arnau: This Sprint as discussed in the demo we had several issues concerning the development of the Jboss application, we can appreciate it in the graph that has slowed our desired speed of development, the team adapted quick and found solutions like implemented an auxiliary API for testing though.
+The amount of daily meetings has increased for this sprint, meaning overall better communication._
 
 ## Client Improvements 
 
