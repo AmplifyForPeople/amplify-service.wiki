@@ -57,6 +57,8 @@
 
 [Sprint Review (20-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(20-11-2018))
 
+[Sprint Review (20-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(10-12-2018))
+
 ## Sprint Retrospective :thinking: :ok_hand: 
 
 [Sprint Retrospective (05-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Retrospective-(05-11-2018))
@@ -103,13 +105,13 @@ Zip file with documentation. You should provide the main screenshot files, the e
 ### Sprint 3
 
 Integration of the project, focusing on Android development in order to finish it
-* [ ] Mock of data in the server
-* [ ] API using mocks
-* [ ] API endpoints
-* [ ] Datasource
-* [ ] Android visual refinement
-* [ ] Activity refinement
-* [ ] Volley on Android
-* [ ] Volley against Amplify API
+* [x] Mock of data in the server
+* [X] API using mocks
+* [X] API endpoints
+* [X] Datasource
+* [X] Android visual refinement
+* [X] Activity refinement
+* [X] Volley on Android
+* [X] Volley against Amplify API
 
 ### Sprint 4
