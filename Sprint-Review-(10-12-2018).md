@@ -4,7 +4,7 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Integrate Android | Android volley, integration, scrum master | Yes |
+| Integrate Android | Android volley, adapters and details activity | Yes |
 | Back-end Jboss | Java EE, database, coordination module | Yes |  
 | Back-end data managment | External api, DTO, data generation and processing | Yes |
 | Android layouts and views | Android, integration | Partially, integrated with spring not jboss |
