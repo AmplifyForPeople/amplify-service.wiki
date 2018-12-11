@@ -4,9 +4,6 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Client Uses Cases | Specify the main scenarios that the Client application would have to acquire | Yes |
-| Develop the Web service | Develop the Java EE project and compress it into an EAR file | Yes |
-| Develop Angular MockUp |  Develop the Angular mockup to be delivered on the end of the Sprint  | Yes |
 | Integrate Android | Android volley, integration, scrum master | Yes |
 | Back-end Jboss | Java EE, database, coordination module | Yes |  
 | Back-end data managment | External api, DTO, data generation and processing | Yes |
