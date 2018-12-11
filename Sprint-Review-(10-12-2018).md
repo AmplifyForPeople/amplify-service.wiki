@@ -11,11 +11,7 @@
 
 ## Burn-down Graph
 
-![Sprint-2 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Burndown-Report-Sprint2.png?raw=true)
-
-## Burn-up (Velocity) Graph
-
-![Sprint-2 Burn-up](https://github.com/AmplifyForPeople/Library/blob/master/Release-Report-Sprint2.png?raw=true)
+![Sprint-3 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Burndown-Report-Sprint3.png?raw=true)
 
 
 ## Client Improvements 
