@@ -13,7 +13,8 @@ Overall we had better team communication from the previous ones.
 
 | Team Member  | Issue Found  |  
 |---|---|
-Kevin García | Improve communication, push work to github and more proactivity |   
+Kevin García | push work to github and more proactivity |   
+Team | Be more talkative |
 
 ## Restrospective Actions
 
