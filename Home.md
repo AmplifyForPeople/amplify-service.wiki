@@ -66,7 +66,7 @@
 [Sprint Retrospective (20-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Retrospective-(20-11-2018))
 
 
-[Sprint Retrospective (11-12-2018)](https://github.com/AmpclifyForPeople/amplify-service/wiki/Sprint-Retrospective-(11-12-2018))
+[Sprint Retrospective (11-12-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Retrospective-(11-12-2018))
 
 
 
