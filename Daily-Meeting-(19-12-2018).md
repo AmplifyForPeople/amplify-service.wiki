@@ -13,6 +13,8 @@
 |---|---|---|---|
 |T| State of art of recommendation | Arnau | -
 |T| Create issues and assign work | Sergi | 20/12/2018
+|T| Solutions for QR scanning | Franco | 20/12/2018
+|I| Debating integration of big data architecture or real-life streaming | Arnau | 20/12/2018
 
 
 T: Task
