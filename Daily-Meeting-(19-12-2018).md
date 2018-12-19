@@ -12,6 +12,7 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 |T| State of art of recommendation | Arnau | -
+|T| Create issues and assign work | Sergi | 20/12/2018
 
 
 T: Task
