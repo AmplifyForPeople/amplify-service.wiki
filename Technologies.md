@@ -21,6 +21,12 @@ https://angular.io/
 
 https://spring.io/
 
+# RabbitMQ
+
+# Firebase
+
+# Spark
+
 ## Dependencies
 ```
         <dependency>
