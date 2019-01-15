@@ -10,11 +10,9 @@
 
 ## Burn-down Graph
 
-![Sprint-3 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/Burndown-Report-Sprint3.png.PNG)
-_Arnau: This Sprint as discussed in the demo we had several issues concerning the development of the Jboss application, we can appreciate it in the graph that has slowed our desired speed of development, the team adapted quick and found solutions like implemented an auxiliary API for testing though.
-The amount of daily meetings has increased for this sprint, meaning overall better communication._
+![Sprint-4 Burn-down](https://github.com/AmplifyForPeople/Library/blob/master/burndown.PNG)
+_Arnau: Considering we have lost a member during the process, we did a great job. In particular my team mates Franco and Sergi pulled off the work and we achieved good TECHNICAL results._
 
 ## Client Improvements 
 
-- Would be nice to have intelligence in the application
-- Work the connectivity of the Android devices to the system using QR/Codes ideally.
+- Prepare the demo
