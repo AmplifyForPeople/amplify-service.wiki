@@ -65,7 +65,7 @@
 
 [Sprint Review (20-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(20-11-2018))
 
-[Sprint Review (20-11-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(10-12-2018))
+[Sprint Review (10-12-2018)](https://github.com/AmplifyForPeople/amplify-service/wiki/Sprint-Review-(10-12-2018))
 
 ## Sprint Retrospective :thinking: :ok_hand: 
 
