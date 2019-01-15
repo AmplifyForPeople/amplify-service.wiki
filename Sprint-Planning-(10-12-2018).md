@@ -1,4 +1,4 @@
-# Sprint 3 - Integration, datasource and service (21/11/2018 -> 6/12/2018)
+# Sprint 4 IoT Platform, Android integration with datasource, refinement
 
 | Assistant  | Role  |  
 |---|---|
@@ -8,14 +8,22 @@
 | Arnau Diaz	|  Developer |
 
 
-## Sprint Planning Overview
+## Sprint Planning 
 
-...
+**Integrate the IoT platform**
+* Use AMQP protocol in the backend. 
+
+
+**Android integration with the datasource**
+* Use the new API endpoints in the Android device to show data
+
+**Work with the datasource**
+* Fix JBoss problems
 
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau Díaz  | Angular, integration, scrum master |
+| Arnau Díaz  | Slides and IoT |
 | Sergi López  | Java EE, database, coordination module |   
-| Kevin García | External api, DTO, data generation and processing |  
+| Kevin García | Angular client |  
 | Franco Friz | Android, integration |
